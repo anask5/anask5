@@ -5,7 +5,7 @@ B.Tech Computer Science student building real-world systems across frontend, bac
 I focus on writing clean, structured code and deploying projects end-to-end from UI to infrastructure.
 
 Currently exploring:
-- 🧠 Bakend Development
+- 🧠 Backend Development
 - ⚙️ Backend APIs & System Design
 - 📊 Applied NLP using TensorFlow
 
